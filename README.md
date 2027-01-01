@@ -6,6 +6,7 @@
   
 ## Games
 - [`forsaken`](https://github.com/kafkacoppercorn/forsaken) — A PICO-8 game about following the light
+- [`halvhjerte`](https://github.com/kafkacoppercorn/halvhjerte) — A PICO-8 game about patience and finding your way back home 
 
 ## Templates
 - [`pico-8-agent-template`](https://github.com/kafkacoppercorn/pico-8-agent-template) — An agent template for creating PICO-8 games
